@@ -1,0 +1,12 @@
+[
+  {
+    "sku": "X",
+    "lot": "early",
+    "pick": 4
+  },
+  {
+    "sku": "X",
+    "lot": "late",
+    "pick": 2
+  }
+]
